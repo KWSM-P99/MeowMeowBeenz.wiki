@@ -1,5 +1,3 @@
-# Initial Requirements
-
 ## Functional
 
 ### System
