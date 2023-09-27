@@ -1,6 +1,9 @@
 #Initial Requirements
+
 ##Functional
+
 ###System
+
 **Create-Modify-Delete Bonuses** - As an officer I need to be able to create, modify, and delete different kinds of bonuses so that they can be quickly applied to events.
 *\*Examples of this include the level 60 bonus in sky or the Cleric bonus in ToV and other places. Please discuss.*
 
