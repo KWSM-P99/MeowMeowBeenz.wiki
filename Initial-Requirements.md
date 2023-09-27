@@ -6,23 +6,23 @@
 
 - **Create-Modify-Delete Event Template** - As an officer I need to be able to create, modify and delete different Event Templates so that I can quickly create individual events.
 *Examples would be the creation of a VS event worth 6 mmbz.
-*Event Templates can have Bonuses which are automatically applied to individual events.
+```*Event Templates can have Bonuses which are automatically applied to individual events.```
 
 - **Create-Modify-Delete Adjustment Template** - As an officer I need to be able to create, modify, and delete different Adjustment Templates so that I can quickly create types of tasks members can complete for rewards so that we can programmatically control and audit the adjustment system.
-*This may not strictly be necessary. Adjustments could just require a note for reasoning.
+```*This may not strictly be necessary. Adjustments could just require a note for reasoning.```
 
 - **Check MMB** - As a member, I need to be able to look up the current and lifetime MMBz of both myself and others so that I can efficiently use and audit the system.
 
 - **Check Alts** - As a member I need to be able to look up the characters associated with a particular user so that I can use the system when necessary to determine identity.
-*This should show the account name to discord id link.
+```*This should show the account name to discord id link.```
 
 - **Manage my Characters** - As a member, I need to be able to add and modify the status of characters for my own MMBz account.
 
 - **Manage others Characters** - As an officer, I need the ability to add and modify the status of everyone's characters so that I can help administrate the system in an efficient fashion.
 
 - **Item History** - As a member I need to be able to see the historical information for an item so that I can see important information about that item.
-*How many have dropped?
-*Who spent on the item and how much?
+```*How many have dropped?```
+```*Who spent on the item and how much?```
 
 - **User Item History** - As a member I need to be able to look up what other users have spent their MMBz on so that I can be fully informed and help audit the system.
 
@@ -40,14 +40,14 @@
 - **Modify Bid** - As a member I need the ability to modify my bid before it is awarded in case I made a typo or changed my mind.
 
 - **Verify Bids** - As an officer, I need the system to automatically verify that bids are legal so that someone cannot bid more MMBz than they currently have.
-*Basic verification only. Checking for Restricted/Unrestricted etc would not allow the system to be as flexible to rule changes.
-*Perhaps it needs to only verify the winner. I think that it depends on the outcome of the open bidding discussion.
+```*Basic verification only. Checking for Restricted/Unrestricted etc would not allow the system to be as flexible to rule changes.```
+```*Perhaps it needs to only verify the winner. I think that it depends on the outcome of the open bidding discussion.```
 
 - **Monitor Bids** - As a member I need to be able to monitor current bids from discord so that I can know if I need to stick around until bids are complete or not. 
-*This is open bidding not closed bidding as currently used by kwsm. Please debate as it would require a rule change.
+```*This is open bidding not closed bidding as currently used by kwsm. Please debate as it would require a rule change.```
 
 - **Declare Winner** - As an officer I need to be able to end bidding and see who won an item so that I can efficiently complete item bidding.
-*Does this need to be an officer only? Could it not be a member running this? Please debate
+```*Does this need to be an officer only? Could it not be a member running this? Please debate```
 
 - **Declare Next Winner** - As an officer I need to be able to remove a winner from a completed bid in case of a problem and award it to the next highest bidder so that we don't charge people for items they did not get.
 
@@ -59,9 +59,9 @@
 
 ## Events
 - **Add Event** - As a member I need to be able to add, modify and delete an open an event so that I can quickly and efficiently create the necessary structures for people to be able to bid on items and earn MMBz.
-*Possibly create events from guild chat. Please Discuss.
+```*Possibly create events from guild chat. Please Discuss.
 *Members or officers?
-*Modify and Delete should maybe be restricted to officers and the creator or the event?
+*Modify and Delete should maybe be restricted to officers and the creator or the event?```
 
 - **Add-Remove Attendance** - As a member, I need to be able add or remove an attendance taken directly from an EQ log file and add it to an existing event so that everyone can identify changes that need to be made while the event is fresh.
 What if I forgot to get a log and compiled a list of names manually? Can we process that?
