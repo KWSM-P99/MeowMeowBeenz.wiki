@@ -8,10 +8,10 @@
 *Examples would be the creation of a VS event worth 6 mmbz.
 *Event Templates can have Bonuses which are automatically applied to individual events.
 
--**Create-Modify-Delete Adjustment Template** - As an officer I need to be able to create, modify, and delete different Adjustment Templates so that I can quickly create types of tasks members can complete for rewards so that we can programmatically control and audit the adjustment system.
+- **Create-Modify-Delete Adjustment Template** - As an officer I need to be able to create, modify, and delete different Adjustment Templates so that I can quickly create types of tasks members can complete for rewards so that we can programmatically control and audit the adjustment system.
 *This may not strictly be necessary. Adjustments could just require a note for reasoning.
 
--**Check MMB** - As a member, I need to be able to look up the current and lifetime MMBz of both myself and others so that I can efficiently use and audit the system.
+- **Check MMB** - As a member, I need to be able to look up the current and lifetime MMBz of both myself and others so that I can efficiently use and audit the system.
 
 -**Check Alts** - As a member I need to be able to look up the characters associated with a particular user so that I can use the system when necessary to determine identity.
 *This should show the account name to discord id link.
