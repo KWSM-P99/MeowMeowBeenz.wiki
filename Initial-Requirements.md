@@ -2,34 +2,34 @@
 
 ### System
 
-**Create-Modify-Delete Bonuses** - As an officer I need to be able to create, modify, and delete different kinds of bonuses so that they can be quickly applied to events.
-
+-**Create-Modify-Delete Bonuses** - As an officer I need to be able to create, modify, and delete different kinds of bonuses so that they can be quickly applied to events.
 *\*Examples of this include the level 60 bonus in sky or the Cleric bonus in ToV and other places. Please discuss.*
 
-**Create-Modify-Delete Event Template** - As an officer I need to be able to create, modify and delete different Event Templates so that I can quickly create individual events.
+-**Create-Modify-Delete Event Template** - As an officer I need to be able to create, modify and delete different Event Templates so that I can quickly create individual events.
 *Examples would be the creation of a VS event worth 6 mmbz.
 *Event Templates can have Bonuses which are automatically applied to individual events.
 
-**Create-Modify-Delete Adjustment Template** - As an officer I need to be able to create, modify, and delete different Adjustment Templates so that I can quickly create types of tasks members can complete for rewards so that we can programmatically control and audit the adjustment system.
+-**Create-Modify-Delete Adjustment Template** - As an officer I need to be able to create, modify, and delete different Adjustment Templates so that I can quickly create types of tasks members can complete for rewards so that we can programmatically control and audit the adjustment system.
 *This may not strictly be necessary. Adjustments could just require a note for reasoning.
 
-**Check MMB** - As a member, I need to be able to look up the current and lifetime MMBz of both myself and others so that I can efficiently use and audit the system.
+-**Check MMB** - As a member, I need to be able to look up the current and lifetime MMBz of both myself and others so that I can efficiently use and audit the system.
 
-**Check Alts** - As a member I need to be able to look up the characters associated with a particular user so that I can use the system when necessary to determine identity.
+-**Check Alts** - As a member I need to be able to look up the characters associated with a particular user so that I can use the system when necessary to determine identity.
 *This should show the account name to discord id link.
 
-**Manage my Characters** - As a member, I need to be able to add and modify the status of characters for my own MMBz account.
+-**Manage my Characters** - As a member, I need to be able to add and modify the status of characters for my own MMBz account.
 
-**Manage others Characters** - As an officer, I need the ability to add and modify the status of everyone's characters so that I can help administrate the system in an efficient fashion.
+-**Manage others Characters** - As an officer, I need the ability to add and modify the status of everyone's characters so that I can help administrate the system in an efficient fashion.
 
 
-**Item History** - As a member I need to be able to see the historical information for an item so that I can see important information about that item.
+-**Item History** - As a member I need to be able to see the historical information for an item so that I can see important information about that item.
 *How many have dropped?
 *Who spent on the item and how much?
 
-**User Item History** - As a member I need to be able to look up what other users have spent their MMBz on so that I can be fully informed and help audit the system.
+-**User Item History** - As a member I need to be able to look up what other users have spent their MMBz on so that I can be fully informed and help audit the system.
 
-**Item Recent History** - As a member, I need to be able to see the most recent MMBz spends from myself and others.
+-**Item Recent History** - As a member, I need to be able to see the most recent MMBz spends from myself and others.
+
 ###Bidding
 **Guild Chat Bid** - As a member I need to be able to bid from guild chat so that all of my focus can remain on raiding.
 
