@@ -59,9 +59,9 @@
 
 ## Events
 - **Add Event** - As a member I need to be able to add, modify and delete an open an event so that I can quickly and efficiently create the necessary structures for people to be able to bid on items and earn MMBz.
-```*Possibly create events from guild chat. Please Discuss.
-*Members or officers?
-*Modify and Delete should maybe be restricted to officers and the creator or the event?```
+```*Possibly create events from guild chat. Please Discuss.```
+```*Members or officers?```
+```*Modify and Delete should maybe be restricted to officers and the creator or the event?```
 
 - **Add-Remove Attendance** - As a member, I need to be able add or remove an attendance taken directly from an EQ log file and add it to an existing event so that everyone can identify changes that need to be made while the event is fresh.
 What if I forgot to get a log and compiled a list of names manually? Can we process that?
@@ -82,8 +82,8 @@ What if I forgot to get a log and compiled a list of names manually? Can we proc
 - **Duplicate Name Detection** - As an Administrator of the system, I need the system to automatically detect duplicate attendees to events so that the system does not give the same person double MMBz for the same event.
 
 - **Manually Apply Bonuses** - As an officer, I need to be able to apply premade bonuses to an event so that I can efficiently complete events instead of doing adjustments by hand.
-*Automatic Bonuses are applied with the use of Event Templates.
-*This is intended for one off use. Think of an award for an efficient Growth clear.
+```*Automatic Bonuses are applied with the use of Event Templates.```
+```*This is intended for one off use. Think of an award for an efficient Growth clear.```
 
 - **Close Event** - As an officer I need to be able to close an event so that members can no longer continue to make modifications to it.
 *Officers should still be able to modify old events
@@ -93,22 +93,22 @@ What if I forgot to get a log and compiled a list of names manually? Can we proc
 - **View Event History** - As a member I need to be able to view the chronological order events and to filter them in useful ways so that I can find specific events and examine historical data.
 
 - **View Event KPI** - As a member I need to be able to view important metrics about raids so that I can make data driven decisions.
-*This includes things like class composition and MMBz spent at the event divided by MMBz earned at that event.
-*The specific KPI we want to look at will require further discussion.
+```*This includes things like class composition and MMBz spent at the event divided by MMBz earned at that event.```
+```*The specific KPI we want to look at will require further discussion.```
 
 - **View Meta Event KPI** - As a member I need to be able to view important KPI information over time so that I can identify trends and make less arbitrary data driven decisions.
 
 
 ## Adjustments
 - **Add Adjustment** - As a member, I need to be able to add, modify, and delete my own adjustments before they are processed so that I can complete tasks that are not associated with events.
-*We need to discuss how long an adjustment will take to be processed so that people can't add adjustments to win bids.
+```*We need to discuss how long an adjustment will take to be processed so that people can't add adjustments to win bids.```
 
 - **Audit Adjustments** - As a member, I need to be able to see and review adjustments in different ways so that I can ensure the honesty and integrity of the adjustment system and the mmbz system as a whole.
 
 - **Pause Adjustments** - As an officer I need the ability to pause adjustments for an event like a draft so that people cannot abuse the system to jump ahead of their competitors at the last minute.
 
 - **Spend Adjustment** - As an officer I need to be able to apply spend adjustments to members that take away some or all of a user's MMBz so that I can apply negative MMBz corrections that are not associated with events.
-*Think of things like punishing a member by docking them beanz.
+```*Think of things like punishing a member by docking them beanz.```
 
 
 # Non-Functional:
